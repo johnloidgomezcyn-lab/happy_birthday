@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Lover! 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+
+    <!-- START SCREEN -->
+    <section id="startScreen" class="screen active">
+      <div class="stars"></div>
+      <div class="cloud cloud-a"></div>
+      <div class="cloud cloud-b"></div>
+      <div class="moon">♥</div>
+
+      <div class="hero-couple" aria-hidden="true">
+        <div class="person person-left">
+          <div class="hair"></div><div class="head"></div><div class="body"></div>
+          <div class="arm"></div><div class="leg"></div>
+        </div>
+        <div class="person person-right">
+          <div class="hair"></div><div class="head"></div><div class="body"></div>
+          <div class="arm"></div><div class="leg"></div>
+        </div>
+        <div class="heart-float">♥</div>
+      </div>
+
+      <div class="title-card">
+        <p class="tiny">A LITTLE SURPRISE FOR YOU</p>
+        <h1>Happy Birthday,<br><span>Lover!</span> 💗</h1>
+        <p class="subtitle">I made a tiny pixel world just for you.</p>
+        <button class="pixel-btn" data-next="passwordScreen">START ♥</button>
+      </div>
+    </section>
+
+    <!-- PASSWORD SCREEN -->
+    <section id="passwordScreen" class="screen">
+      <div class="sky"></div>
+      <div class="password-layout">
+        <div class="scene-couple">
+          <div class="pixel-person p1"><i></i><b></b><em></em></div>
+          <div class="pixel-person p2"><i></i><b></b><em></em></div>
+          <div class="little-heart">♥</div>
+        </div>
+
+        <div class="password-panel">
+          <p class="tiny">LEVEL 01</p>
+          <h2>Guess the<br>password</h2>
+          <div class="code-boxes" id="codeBoxes">
+            <span>_</span><span>_</span><span>_</span><span>_</span>
+          </div>
+          <div class="keypad">
+            <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+            <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+            <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+            <button data-key="*">*</button><button data-key="0">0</button><button data-key="#">#</button>
+          </div>
+          <p id="passwordMessage" class="message">Hint: a special number only we know ♡</p>
+          <button class="small-btn" id="clearCode">CLEAR</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFT SCREEN -->
+    <section id="giftScreen" class="screen">
+      <div class="sky"></div>
+      <div class="gift-content">
+        <p class="tiny">LEVEL 02</p>
+        <h2>Choose a gift</h2>
+        <p class="subtitle">Only one contains the next surprise...</p>
+
+        <div class="gifts">
+          <button class="gift" data-gift="right"><span class="bow">🎀</span><span class="box">🎁</span></button>
+          <button class="gift" data-gift="right"><span class="bow">🎀</span><span class="box">🎁</span></button>
+          <button class="gift" data-gift="right"><span class="bow">🎀</span><span class="box">🎁</span></button>
+        </div>
+        <p id="giftMessage" class="message">Pick one ♡</p>
+      </div>
+    </section>
+
+    <!-- LETTER SCREEN -->
+    <section id="letterScreen" class="screen">
+      <div class="sky"></div>
+      <div class="letter-wrap">
+        <button class="arrow-btn" id="toMusic" aria-label="Next">➜</button>
+        <article class="letter">
+          <div class="paper-corner"></div>
+          <p>Happy Birthday, Love! 🥺❤️</p>
+          <p>Today is your special day, and I just want you to know how thankful I am that you came into my life. Thank you for all the memories, the laughter, the late-night talks, and even the simple moments that became special because they were with you.</p>
+          <p>I know things haven't been easy for us lately, and maybe we're not where we used to be. But despite everything, I still genuinely wish for your happiness and peace. You deserve all the good things life has to offer.</p>
+          <p>I made this little website just for you because I wanted to give you something that came from my heart. It may not be perfect, but every part of it was made with you in mind. 🥺❤️</p>
+          <p>I hope this little surprise makes you smile today, even just for a moment.</p>
+          <p>Happy Birthday once again, love❤️</p>
+          <p>Please take care of yourself always. Enjoy your day and keep smiling. You deserve to be happy. 🫶🏻</p>
+          <p class="signature">With love,<br>Johnloid Gomez 💗</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MUSIC SCREEN -->
+    <section id="musicScreen" class="screen">
+      <div class="sky"></div>
+      <div class="music-layout">
+        <div class="music-player">
+          <div class="window-top"><span>♪ Now Playing</span><b>— □ ×</b></div>
+          <div class="album">
+            <div class="album-heart">♥</div>
+            <div class="album-label">FOR YOU</div>
+          </div>
+          <div class="track">
+            <strong id="trackTitle">Our Little Song</strong>
+            <span id="trackSubtitle">made with love ♡</span>
+          </div>
+          <audio id="birthdayAudio" preload="auto"></audio>
+          <div class="progress"><i id="progressBar"></i></div>
+          <div class="controls">
+            <button id="shuffle">⤨</button>
+            <button id="prev">|◀</button>
+            <button id="play" class="play">▶</button>
+            <button id="next">▶|</button>
+            <button id="repeat">↻</button>
+          </div>
+        </div>
+        <div class="music-word">Song<br><span>for you</span> ♫</div>
+      </div>
+
+      <div class="final-message">
+        <h2>You are my favorite person. 💗</h2>
+        <p>Thank you for being you. Happy birthday, love!</p>
+        <button class="pixel-btn" id="restart">PLAY AGAIN</button>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
